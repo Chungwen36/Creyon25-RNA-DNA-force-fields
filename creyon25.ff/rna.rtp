@@ -1,0 +1,1504 @@
+[ bondedtypes ]
+; Col 1: Type of bond
+; Col 2: Type of angles
+; Col 3: Type of proper dihedrals
+; Col 4: Type of improper dihedrals
+; Col 5: Generate all dihedrals if 1, only heavy atoms of 0.
+; Col 6: Number of excluded neighbors for nonbonded interactions
+; Col 7: Generate 1,4 interactions between pairs of hydrogens if 1
+; Col 8: Remove impropers over the same bond as a proper if it is 1
+; bonds  angles  dihedrals  impropers all_dihedrals nrexcl HH14 RemoveDih
+     1       1          9          4        1         3      1     0
+
+                 
+; 5' (XXF), 3' (XXT), non-terminal (XX) 
+                
+                        
+[ RA5 ]
+ [ atoms ]
+   H5T    HO            0.42950     1
+   O5'    OH           -0.62230     2
+   C5'    CI            0.05580     3
+  H5'1    H1            0.06790     4
+  H5'2    H1            0.06790     5
+   C4'    CT            0.10650     6
+   H4'    H1            0.11740     7
+   O4'    OS           -0.35480     8
+   C1'    CT            0.05250     9
+   H1'    H2            0.20070    10
+    N9    N*           -0.02460    11
+    C8    CK            0.35310    12
+    H8    H5            0.02720    13
+    N7    NB           -0.66660    14
+    C5    CB            0.04660    15
+    C6    CA            0.75940    16
+    N6    N2           -0.83200    17
+   H61    H             0.35930    18
+   H62    H             0.35930    19
+    N1    NC           -0.73840    20
+    C2    CQ            0.50170    21
+    H2    H5            0.01960    22
+    N3    NC           -0.61430    23
+    C4    CB            0.31250    24
+   C3'    CT            0.20220    25
+   H3'    H1            0.06150    26
+   C2'    CT            0.06700    27
+  H2'1    H1            0.09720    28
+   O2'    OH           -0.61390    29
+  HO'2    HO            0.41860    30
+   O3'    OS_case      -0.52460    31
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PORA_gamma_multi1
+ O5'   C5'    C4'   C3'      PORA_gamma_multi2
+ O5'   C5'    C4'   C3'      PORA_gamma_multi3
+ O5'   C5'    C4'   C3'      PORA_gamma_multi4
+ C5'   C4'    C3'   O3'      PORA_delta_multi1
+ C5'   C4'    C3'   O3'      PORA_delta_multi2
+ C5'   C4'    C3'   O3'      PORA_delta_multi3
+ C5'   C4'    C3'   O3'      PORA_delta_multi4
+ C4'   C3'    O3'   +P       PORA_epsilon_multi1
+ C4'   C3'    O3'   +P       PORA_epsilon_multi2
+ C4'   C3'    O3'   +P       PORA_epsilon_multi3
+ C4'   C3'    O3'   +P       PORA_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORA_zeta_multi1
+ C3'   O3'    +P   +O5'      PORA_zeta_multi2
+ C3'   O3'    +P   +O5'      PORA_zeta_multi3
+ C3'   O3'    +P   +O5'      PORA_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi4
+ O4'   C1'    N9    C4       PORA_chi_multi1
+ O4'   C1'    N9    C4       PORA_chi_multi2
+ O4'   C1'    N9    C4       PORA_chi_multi3
+ O4'   C1'    N9    C4       PORA_chi_multi4
+ C4'   O4'    C1'   C2'      PORA_nu0_multi1
+ C4'   O4'    C1'   C2'      PORA_nu0_multi2
+ C4'   O4'    C1'   C2'      PORA_nu0_multi3
+ C4'   O4'    C1'   C2'      PORA_nu0_multi4
+ O4'   C1'    C2'   C3'      PORA_nu1_multi1
+ O4'   C1'    C2'   C3'      PORA_nu1_multi2
+ O4'   C1'    C2'   C3'      PORA_nu1_multi3
+ O4'   C1'    C2'   C3'      PORA_nu1_multi4
+ C1'   C2'    C3'   C4'      PORA_nu2_multi1
+ C1'   C2'    C3'   C4'      PORA_nu2_multi2
+ C1'   C2'    C3'   C4'      PORA_nu2_multi3
+ C1'   C2'    C3'   C4'      PORA_nu2_multi4
+ C2'   C3'    C4'   O4'      PORA_nu3_multi1
+ C2'   C3'    C4'   O4'      PORA_nu3_multi2
+ C2'   C3'    C4'   O4'      PORA_nu3_multi3
+ C2'   C3'    C4'   O4'      PORA_nu3_multi4
+ C3'   C4'    O4'   C1'      PORA_nu4_multi1
+ C3'   C4'    O4'   C1'      PORA_nu4_multi2
+ C3'   C4'    O4'   C1'      PORA_nu4_multi3
+ C3'   C4'    O4'   C1'      PORA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1
+                        
+[ RA ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.05250    11
+   H1'    H2            0.20070    12
+    N9    N*           -0.02460    13
+    C8    CK            0.35310    14
+    H8    H5            0.02720    15
+    N7    NB           -0.66660    16
+    C5    CB            0.04660    17
+    C6    CA            0.75940    18
+    N6    N2           -0.83200    19
+   H61    H             0.35930    20
+   H62    H             0.35930    21
+    N1    NC           -0.73840    22
+    C2    CQ            0.50170    23
+    H2    H5            0.01960    24
+    N3    NC           -0.61430    25
+    C4    CB            0.31250    26
+   C3'    CT            0.20220    27
+   H3'    H1            0.06150    28
+   C2'    CT            0.06700    29
+  H2'1    H1            0.09720    30
+   O2'    OH           -0.61390    31
+  HO'2    HO            0.41860    32
+   O3'    OS_case      -0.52460    33
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORA_alpha_multi1
+-O3'    P     O5'   C5'      PORA_alpha_multi2
+-O3'    P     O5'   C5'      PORA_alpha_multi3
+-O3'    P     O5'   C5'      PORA_alpha_multi4
+  P    O5'    C5'   C4'      PORA_beta_multi1
+  P    O5'    C5'   C4'      PORA_beta_multi2
+  P    O5'    C5'   C4'      PORA_beta_multi3
+  P    O5'    C5'   C4'      PORA_beta_multi4
+ O5'   C5'    C4'   C3'      PORA_gamma_multi1
+ O5'   C5'    C4'   C3'      PORA_gamma_multi2
+ O5'   C5'    C4'   C3'      PORA_gamma_multi3
+ O5'   C5'    C4'   C3'      PORA_gamma_multi4
+ C5'   C4'    C3'   O3'      PORA_delta_multi1
+ C5'   C4'    C3'   O3'      PORA_delta_multi2
+ C5'   C4'    C3'   O3'      PORA_delta_multi3
+ C5'   C4'    C3'   O3'      PORA_delta_multi4
+ C4'   C3'    O3'   +P       PORA_epsilon_multi1
+ C4'   C3'    O3'   +P       PORA_epsilon_multi2
+ C4'   C3'    O3'   +P       PORA_epsilon_multi3
+ C4'   C3'    O3'   +P       PORA_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORA_zeta_multi1
+ C3'   O3'    +P   +O5'      PORA_zeta_multi2
+ C3'   O3'    +P   +O5'      PORA_zeta_multi3
+ C3'   O3'    +P   +O5'      PORA_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi4
+ O4'   C1'    N9    C4       PORA_chi_multi1
+ O4'   C1'    N9    C4       PORA_chi_multi2
+ O4'   C1'    N9    C4       PORA_chi_multi3
+ O4'   C1'    N9    C4       PORA_chi_multi4
+ C4'   O4'    C1'   C2'      PORA_nu0_multi1
+ C4'   O4'    C1'   C2'      PORA_nu0_multi2
+ C4'   O4'    C1'   C2'      PORA_nu0_multi3
+ C4'   O4'    C1'   C2'      PORA_nu0_multi4
+ O4'   C1'    C2'   C3'      PORA_nu1_multi1
+ O4'   C1'    C2'   C3'      PORA_nu1_multi2
+ O4'   C1'    C2'   C3'      PORA_nu1_multi3
+ O4'   C1'    C2'   C3'      PORA_nu1_multi4
+ C1'   C2'    C3'   C4'      PORA_nu2_multi1
+ C1'   C2'    C3'   C4'      PORA_nu2_multi2
+ C1'   C2'    C3'   C4'      PORA_nu2_multi3
+ C1'   C2'    C3'   C4'      PORA_nu2_multi4
+ C2'   C3'    C4'   O4'      PORA_nu3_multi1
+ C2'   C3'    C4'   O4'      PORA_nu3_multi2
+ C2'   C3'    C4'   O4'      PORA_nu3_multi3
+ C2'   C3'    C4'   O4'      PORA_nu3_multi4
+ C3'   C4'    O4'   C1'      PORA_nu4_multi1
+ C3'   C4'    O4'   C1'      PORA_nu4_multi2
+ C3'   C4'    O4'   C1'      PORA_nu4_multi3
+ C3'   C4'    O4'   C1'      PORA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'  
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1  
+                        
+[ RA3 ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.05250    11
+   H1'    H2            0.20070    12
+    N9    N*           -0.02460    13
+    C8    CK            0.35310    14
+    H8    H5            0.02720    15
+    N7    NB           -0.66660    16
+    C5    CB            0.04660    17
+    C6    CA            0.75940    18
+    N6    N2           -0.83200    19
+   H61    H             0.35930    20
+   H62    H             0.35930    21
+    N1    NC           -0.73840    22
+    C2    CQ            0.50170    23
+    H2    H5            0.01960    24
+    N3    NC           -0.61430    25
+    C4    CB            0.31250    26
+   C3'    CT            0.20220    27
+   H3'    H1            0.06150    28
+   C2'    CT            0.06700    29
+  H2'1    H1            0.09720    30
+   O2'    OH           -0.61390    31
+  HO'2    HO            0.41860    32
+   O3'    OH           -0.65410    33
+   H3T    HO            0.43760    34
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORA_alpha_multi1
+-O3'    P     O5'   C5'      PORA_alpha_multi2
+-O3'    P     O5'   C5'      PORA_alpha_multi3
+-O3'    P     O5'   C5'      PORA_alpha_multi4
+  P    O5'    C5'   C4'      PORA_beta_multi1
+  P    O5'    C5'   C4'      PORA_beta_multi2
+  P    O5'    C5'   C4'      PORA_beta_multi3
+  P    O5'    C5'   C4'      PORA_beta_multi4
+ O5'   C5'    C4'   C3'      PORA_gamma_multi1
+ O5'   C5'    C4'   C3'      PORA_gamma_multi2
+ O5'   C5'    C4'   C3'      PORA_gamma_multi3
+ O5'   C5'    C4'   C3'      PORA_gamma_multi4
+ C5'   C4'    C3'   O3'      PORA_delta_multi1
+ C5'   C4'    C3'   O3'      PORA_delta_multi2
+ C5'   C4'    C3'   O3'      PORA_delta_multi3
+ C5'   C4'    C3'   O3'      PORA_delta_multi4
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORA_kappa_multi4
+ O4'   C1'    N9    C4       PORA_chi_multi1
+ O4'   C1'    N9    C4       PORA_chi_multi2
+ O4'   C1'    N9    C4       PORA_chi_multi3
+ O4'   C1'    N9    C4       PORA_chi_multi4
+ C4'   O4'    C1'   C2'      PORA_nu0_multi1
+ C4'   O4'    C1'   C2'      PORA_nu0_multi2
+ C4'   O4'    C1'   C2'      PORA_nu0_multi3
+ C4'   O4'    C1'   C2'      PORA_nu0_multi4
+ O4'   C1'    C2'   C3'      PORA_nu1_multi1
+ O4'   C1'    C2'   C3'      PORA_nu1_multi2
+ O4'   C1'    C2'   C3'      PORA_nu1_multi3
+ O4'   C1'    C2'   C3'      PORA_nu1_multi4
+ C1'   C2'    C3'   C4'      PORA_nu2_multi1
+ C1'   C2'    C3'   C4'      PORA_nu2_multi2
+ C1'   C2'    C3'   C4'      PORA_nu2_multi3
+ C1'   C2'    C3'   C4'      PORA_nu2_multi4
+ C2'   C3'    C4'   O4'      PORA_nu3_multi1
+ C2'   C3'    C4'   O4'      PORA_nu3_multi2
+ C2'   C3'    C4'   O4'      PORA_nu3_multi3
+ C2'   C3'    C4'   O4'      PORA_nu3_multi4
+ C3'   C4'    O4'   C1'      PORA_nu4_multi1
+ C3'   C4'    O4'   C1'      PORA_nu4_multi2
+ C3'   C4'    O4'   C1'      PORA_nu4_multi3
+ C3'   C4'    O4'   C1'      PORA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'  
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1  
+                        
+                        
+                        
+[ RU5 ]
+ [ atoms ]
+   H5T    HO            0.42950     1
+   O5'    OH           -0.62230     2
+   C5'    CI            0.05580     3
+  H5'1    H1            0.06790     4
+  H5'2    H1            0.06790     5
+   C4'    CT            0.10650     6
+   H4'    H1            0.11740     7
+   O4'    OS           -0.35480     8
+   C1'    CT            0.09040     9
+   H1'    H2            0.18240    10
+    N1    N*            0.05320    11
+    C6    CM           -0.12820    12
+    H6    H4            0.18380    13
+    C5    CM           -0.49070    14
+    H5    HA            0.24980    15
+    C4    C             0.61990    16
+    O4    O            -0.51470    17
+    N3    NA           -0.61390    18
+    H3    H             0.41820    19
+    C2    C             0.60510    20
+    O2    O            -0.53930    21
+   C3'    CT            0.20220    22
+   H3'    H1            0.06150    23
+   C2'    CT            0.06700    24
+  H2'1    H1            0.09720    25
+   O2'    OH           -0.61390    26
+  HO'2    HO            0.41860    27
+   O3'    OS_case      -0.52460    28
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PORU_gamma_multi1
+ O5'   C5'    C4'   C3'      PORU_gamma_multi2
+ O5'   C5'    C4'   C3'      PORU_gamma_multi3
+ O5'   C5'    C4'   C3'      PORU_gamma_multi4
+ C5'   C4'    C3'   O3'      PORU_delta_multi1
+ C5'   C4'    C3'   O3'      PORU_delta_multi2
+ C5'   C4'    C3'   O3'      PORU_delta_multi3
+ C5'   C4'    C3'   O3'      PORU_delta_multi4
+ C4'   C3'    O3'   +P       PORU_epsilon_multi1
+ C4'   C3'    O3'   +P       PORU_epsilon_multi2
+ C4'   C3'    O3'   +P       PORU_epsilon_multi3
+ C4'   C3'    O3'   +P       PORU_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORU_zeta_multi1
+ C3'   O3'    +P   +O5'      PORU_zeta_multi2
+ C3'   O3'    +P   +O5'      PORU_zeta_multi3
+ C3'   O3'    +P   +O5'      PORU_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi4
+ O4'   C1'    N1    C2       PORU_chi_multi1
+ O4'   C1'    N1    C2       PORU_chi_multi2
+ O4'   C1'    N1    C2       PORU_chi_multi3
+ O4'   C1'    N1    C2       PORU_chi_multi4
+ C4'   O4'    C1'   C2'      PORU_nu0_multi1
+ C4'   O4'    C1'   C2'      PORU_nu0_multi2
+ C4'   O4'    C1'   C2'      PORU_nu0_multi3
+ C4'   O4'    C1'   C2'      PORU_nu0_multi4
+ O4'   C1'    C2'   C3'      PORU_nu1_multi1
+ O4'   C1'    C2'   C3'      PORU_nu1_multi2
+ O4'   C1'    C2'   C3'      PORU_nu1_multi3
+ O4'   C1'    C2'   C3'      PORU_nu1_multi4
+ C1'   C2'    C3'   C4'      PORU_nu2_multi1
+ C1'   C2'    C3'   C4'      PORU_nu2_multi2
+ C1'   C2'    C3'   C4'      PORU_nu2_multi3
+ C1'   C2'    C3'   C4'      PORU_nu2_multi4
+ C2'   C3'    C4'   O4'      PORU_nu3_multi1
+ C2'   C3'    C4'   O4'      PORU_nu3_multi2
+ C2'   C3'    C4'   O4'      PORU_nu3_multi3
+ C2'   C3'    C4'   O4'      PORU_nu3_multi4
+ C3'   C4'    O4'   C1'      PORU_nu4_multi1
+ C3'   C4'    O4'   C1'      PORU_nu4_multi2
+ C3'   C4'    O4'   C1'      PORU_nu4_multi3
+ C3'   C4'    O4'   C1'      PORU_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C6    C4    C5    H5
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+                        
+[ RU ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.09040    11
+   H1'    H2            0.18240    12
+    N1    N*            0.05320    13
+    C6    CM           -0.12820    14
+    H6    H4            0.18380    15
+    C5    CM           -0.49070    16
+    H5    HA            0.24980    17
+    C4    C             0.61990    18
+    O4    O            -0.51470    19
+    N3    NA           -0.61390    20
+    H3    H             0.41820    21
+    C2    C             0.60510    22
+    O2    O            -0.53930    23
+   C3'    CT            0.20220    24
+   H3'    H1            0.06150    25
+   C2'    CT            0.06700    26
+  H2'1    H1            0.09720    27
+   O2'    OH           -0.61390    28
+  HO'2    HO            0.41860    29
+   O3'    OS_case      -0.52460    30
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORU_alpha_multi1
+-O3'    P     O5'   C5'      PORU_alpha_multi2
+-O3'    P     O5'   C5'      PORU_alpha_multi3
+-O3'    P     O5'   C5'      PORU_alpha_multi4
+  P    O5'    C5'   C4'      PORU_beta_multi1
+  P    O5'    C5'   C4'      PORU_beta_multi2
+  P    O5'    C5'   C4'      PORU_beta_multi3
+  P    O5'    C5'   C4'      PORU_beta_multi4
+ O5'   C5'    C4'   C3'      PORU_gamma_multi1
+ O5'   C5'    C4'   C3'      PORU_gamma_multi2
+ O5'   C5'    C4'   C3'      PORU_gamma_multi3
+ O5'   C5'    C4'   C3'      PORU_gamma_multi4
+ C5'   C4'    C3'   O3'      PORU_delta_multi1
+ C5'   C4'    C3'   O3'      PORU_delta_multi2
+ C5'   C4'    C3'   O3'      PORU_delta_multi3
+ C5'   C4'    C3'   O3'      PORU_delta_multi4
+ C4'   C3'    O3'   +P       PORU_epsilon_multi1
+ C4'   C3'    O3'   +P       PORU_epsilon_multi2
+ C4'   C3'    O3'   +P       PORU_epsilon_multi3
+ C4'   C3'    O3'   +P       PORU_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORU_zeta_multi1
+ C3'   O3'    +P   +O5'      PORU_zeta_multi2
+ C3'   O3'    +P   +O5'      PORU_zeta_multi3
+ C3'   O3'    +P   +O5'      PORU_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi4
+ O4'   C1'    N1    C2       PORU_chi_multi1
+ O4'   C1'    N1    C2       PORU_chi_multi2
+ O4'   C1'    N1    C2       PORU_chi_multi3
+ O4'   C1'    N1    C2       PORU_chi_multi4
+ C4'   O4'    C1'   C2'      PORU_nu0_multi1
+ C4'   O4'    C1'   C2'      PORU_nu0_multi2
+ C4'   O4'    C1'   C2'      PORU_nu0_multi3
+ C4'   O4'    C1'   C2'      PORU_nu0_multi4
+ O4'   C1'    C2'   C3'      PORU_nu1_multi1
+ O4'   C1'    C2'   C3'      PORU_nu1_multi2
+ O4'   C1'    C2'   C3'      PORU_nu1_multi3
+ O4'   C1'    C2'   C3'      PORU_nu1_multi4
+ C1'   C2'    C3'   C4'      PORU_nu2_multi1
+ C1'   C2'    C3'   C4'      PORU_nu2_multi2
+ C1'   C2'    C3'   C4'      PORU_nu2_multi3
+ C1'   C2'    C3'   C4'      PORU_nu2_multi4
+ C2'   C3'    C4'   O4'      PORU_nu3_multi1
+ C2'   C3'    C4'   O4'      PORU_nu3_multi2
+ C2'   C3'    C4'   O4'      PORU_nu3_multi3
+ C2'   C3'    C4'   O4'      PORU_nu3_multi4
+ C3'   C4'    O4'   C1'      PORU_nu4_multi1
+ C3'   C4'    O4'   C1'      PORU_nu4_multi2
+ C3'   C4'    O4'   C1'      PORU_nu4_multi3
+ C3'   C4'    O4'   C1'      PORU_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C6    C4    C5    H5
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+                        
+[ RU3 ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.09040    11
+   H1'    H2            0.18240    12
+    N1    N*            0.05320    13
+    C6    CM           -0.12820    14
+    H6    H4            0.18380    15
+    C5    CM           -0.49070    16
+    H5    HA            0.24980    17
+    C4    C             0.61990    18
+    O4    O            -0.51470    19
+    N3    NA           -0.61390    20
+    H3    H             0.41820    21
+    C2    C             0.60510    22
+    O2    O            -0.53930    23
+   C3'    CT            0.20220    24
+   H3'    H1            0.06150    25
+   C2'    CT            0.06700    26
+  H2'1    H1            0.09720    27
+   O2'    OH           -0.61390    28
+  HO'2    HO            0.41860    29
+   O3'    OH           -0.65410    30
+   H3T    HO            0.43760    31
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2 
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORU_alpha_multi1
+-O3'    P     O5'   C5'      PORU_alpha_multi2
+-O3'    P     O5'   C5'      PORU_alpha_multi3
+-O3'    P     O5'   C5'      PORU_alpha_multi4
+  P    O5'    C5'   C4'      PORU_beta_multi1
+  P    O5'    C5'   C4'      PORU_beta_multi2
+  P    O5'    C5'   C4'      PORU_beta_multi3
+  P    O5'    C5'   C4'      PORU_beta_multi4
+ O5'   C5'    C4'   C3'      PORU_gamma_multi1
+ O5'   C5'    C4'   C3'      PORU_gamma_multi2
+ O5'   C5'    C4'   C3'      PORU_gamma_multi3
+ O5'   C5'    C4'   C3'      PORU_gamma_multi4
+ C5'   C4'    C3'   O3'      PORU_delta_multi1
+ C5'   C4'    C3'   O3'      PORU_delta_multi2
+ C5'   C4'    C3'   O3'      PORU_delta_multi3
+ C5'   C4'    C3'   O3'      PORU_delta_multi4
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORU_kappa_multi4
+ O4'   C1'    N1    C2       PORU_chi_multi1
+ O4'   C1'    N1    C2       PORU_chi_multi2
+ O4'   C1'    N1    C2       PORU_chi_multi3
+ O4'   C1'    N1    C2       PORU_chi_multi4
+ C4'   O4'    C1'   C2'      PORU_nu0_multi1
+ C4'   O4'    C1'   C2'      PORU_nu0_multi2
+ C4'   O4'    C1'   C2'      PORU_nu0_multi3
+ C4'   O4'    C1'   C2'      PORU_nu0_multi4
+ O4'   C1'    C2'   C3'      PORU_nu1_multi1
+ O4'   C1'    C2'   C3'      PORU_nu1_multi2
+ O4'   C1'    C2'   C3'      PORU_nu1_multi3
+ O4'   C1'    C2'   C3'      PORU_nu1_multi4
+ C1'   C2'    C3'   C4'      PORU_nu2_multi1
+ C1'   C2'    C3'   C4'      PORU_nu2_multi2
+ C1'   C2'    C3'   C4'      PORU_nu2_multi3
+ C1'   C2'    C3'   C4'      PORU_nu2_multi4
+ C2'   C3'    C4'   O4'      PORU_nu3_multi1
+ C2'   C3'    C4'   O4'      PORU_nu3_multi2
+ C2'   C3'    C4'   O4'      PORU_nu3_multi3
+ C2'   C3'    C4'   O4'      PORU_nu3_multi4
+ C3'   C4'    O4'   C1'      PORU_nu4_multi1
+ C3'   C4'    O4'   C1'      PORU_nu4_multi2
+ C3'   C4'    O4'   C1'      PORU_nu4_multi3
+ C3'   C4'    O4'   C1'      PORU_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C6    C4    C5    H5
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+              
+[ RG5 ]
+ [ atoms ]
+   H5T    HO            0.42950     1
+   O5'    OH           -0.62230     2
+   C5'    CI            0.05580     3
+  H5'1    H1            0.06790     4
+  H5'2    H1            0.06790     5
+   C4'    CT            0.10650     6
+   H4'    H1            0.11740     7
+   O4'    OS           -0.35480     8
+   C1'    CT            0.00860     9
+   H1'    H2            0.20060    10
+    N9    N*            0.05130    11
+    C8    CK            0.17930    12
+    H8    H5            0.12660    13
+    N7    NB           -0.51050    14
+    C5    CB            0.14570    15
+    C6    C             0.41900    16
+    O6    O            -0.44430    17
+    N1    NA           -0.93740    18
+    H1    H             0.51160    19
+    C2    CA            0.91450    20
+    N2    N2           -0.85630    21
+   H21    H             0.34240    22
+   H22    H             0.34240    23
+    N3    NC           -0.46820    24
+    C4    CB            0.09070    25
+   C3'    CT            0.20220    26
+   H3'    H1            0.06150    27
+   C2'    CT            0.06700    28
+  H2'1    H1            0.09720    29
+   O2'    OH           -0.61390    30
+  HO'2    HO            0.41860    31
+   O3'    OS_case      -0.52460    32
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PORG_gamma_multi1
+ O5'   C5'    C4'   C3'      PORG_gamma_multi2
+ O5'   C5'    C4'   C3'      PORG_gamma_multi3
+ O5'   C5'    C4'   C3'      PORG_gamma_multi4
+ C5'   C4'    C3'   O3'      PORG_delta_multi1
+ C5'   C4'    C3'   O3'      PORG_delta_multi2
+ C5'   C4'    C3'   O3'      PORG_delta_multi3
+ C5'   C4'    C3'   O3'      PORG_delta_multi4
+ C4'   C3'    O3'   +P       PORG_epsilon_multi1
+ C4'   C3'    O3'   +P       PORG_epsilon_multi2
+ C4'   C3'    O3'   +P       PORG_epsilon_multi3
+ C4'   C3'    O3'   +P       PORG_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORG_zeta_multi1
+ C3'   O3'    +P   +O5'      PORG_zeta_multi2
+ C3'   O3'    +P   +O5'      PORG_zeta_multi3
+ C3'   O3'    +P   +O5'      PORG_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi4
+ O4'   C1'    N9    C4       PORG_chi_multi1
+ O4'   C1'    N9    C4       PORG_chi_multi2
+ O4'   C1'    N9    C4       PORG_chi_multi3
+ O4'   C1'    N9    C4       PORG_chi_multi4
+ C4'   O4'    C1'   C2'      PORG_nu0_multi1
+ C4'   O4'    C1'   C2'      PORG_nu0_multi2
+ C4'   O4'    C1'   C2'      PORG_nu0_multi3
+ C4'   O4'    C1'   C2'      PORG_nu0_multi4
+ O4'   C1'    C2'   C3'      PORG_nu1_multi1
+ O4'   C1'    C2'   C3'      PORG_nu1_multi2
+ O4'   C1'    C2'   C3'      PORG_nu1_multi3
+ O4'   C1'    C2'   C3'      PORG_nu1_multi4
+ C1'   C2'    C3'   C4'      PORG_nu2_multi1
+ C1'   C2'    C3'   C4'      PORG_nu2_multi2
+ C1'   C2'    C3'   C4'      PORG_nu2_multi3
+ C1'   C2'    C3'   C4'      PORG_nu2_multi4
+ C2'   C3'    C4'   O4'      PORG_nu3_multi1
+ C2'   C3'    C4'   O4'      PORG_nu3_multi2
+ C2'   C3'    C4'   O4'      PORG_nu3_multi3
+ C2'   C3'    C4'   O4'      PORG_nu3_multi4
+ C3'   C4'    O4'   C1'      PORG_nu4_multi1
+ C3'   C4'    O4'   C1'      PORG_nu4_multi2
+ C3'   C4'    O4'   C1'      PORG_nu4_multi3
+ C3'   C4'    O4'   C1'      PORG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ RG ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.00860    11
+   H1'    H2            0.20060    12
+    N9    N*            0.05130    13
+    C8    CK            0.17930    14
+    H8    H5            0.12660    15
+    N7    NB           -0.51050    16
+    C5    CB            0.14570    17
+    C6    C             0.41900    18
+    O6    O            -0.44430    19
+    N1    NA           -0.93740    20
+    H1    H             0.51160    21
+    C2    CA            0.91450    22
+    N2    N2           -0.85630    23
+   H21    H             0.34240    24
+   H22    H             0.34240    25
+    N3    NC           -0.46820    26
+    C4    CB            0.09070    27
+   C3'    CT            0.20220    28
+   H3'    H1            0.06150    29
+   C2'    CT            0.06700    30
+  H2'1    H1            0.09720    31
+   O2'    OH           -0.61390    32
+  HO'2    HO            0.41860    33
+   O3'    OS_case      -0.52460    34
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORG_alpha_multi1
+-O3'    P     O5'   C5'      PORG_alpha_multi2
+-O3'    P     O5'   C5'      PORG_alpha_multi3
+-O3'    P     O5'   C5'      PORG_alpha_multi4
+  P    O5'    C5'   C4'      PORG_beta_multi1
+  P    O5'    C5'   C4'      PORG_beta_multi2
+  P    O5'    C5'   C4'      PORG_beta_multi3
+  P    O5'    C5'   C4'      PORG_beta_multi4
+ O5'   C5'    C4'   C3'      PORG_gamma_multi1
+ O5'   C5'    C4'   C3'      PORG_gamma_multi2
+ O5'   C5'    C4'   C3'      PORG_gamma_multi3
+ O5'   C5'    C4'   C3'      PORG_gamma_multi4
+ C5'   C4'    C3'   O3'      PORG_delta_multi1
+ C5'   C4'    C3'   O3'      PORG_delta_multi2
+ C5'   C4'    C3'   O3'      PORG_delta_multi3
+ C5'   C4'    C3'   O3'      PORG_delta_multi4
+ C4'   C3'    O3'   +P       PORG_epsilon_multi1
+ C4'   C3'    O3'   +P       PORG_epsilon_multi2
+ C4'   C3'    O3'   +P       PORG_epsilon_multi3
+ C4'   C3'    O3'   +P       PORG_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORG_zeta_multi1
+ C3'   O3'    +P   +O5'      PORG_zeta_multi2
+ C3'   O3'    +P   +O5'      PORG_zeta_multi3
+ C3'   O3'    +P   +O5'      PORG_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi4
+ O4'   C1'    N9    C4       PORG_chi_multi1
+ O4'   C1'    N9    C4       PORG_chi_multi2
+ O4'   C1'    N9    C4       PORG_chi_multi3
+ O4'   C1'    N9    C4       PORG_chi_multi4
+ C4'   O4'    C1'   C2'      PORG_nu0_multi1
+ C4'   O4'    C1'   C2'      PORG_nu0_multi2
+ C4'   O4'    C1'   C2'      PORG_nu0_multi3
+ C4'   O4'    C1'   C2'      PORG_nu0_multi4
+ O4'   C1'    C2'   C3'      PORG_nu1_multi1
+ O4'   C1'    C2'   C3'      PORG_nu1_multi2
+ O4'   C1'    C2'   C3'      PORG_nu1_multi3
+ O4'   C1'    C2'   C3'      PORG_nu1_multi4
+ C1'   C2'    C3'   C4'      PORG_nu2_multi1
+ C1'   C2'    C3'   C4'      PORG_nu2_multi2
+ C1'   C2'    C3'   C4'      PORG_nu2_multi3
+ C1'   C2'    C3'   C4'      PORG_nu2_multi4
+ C2'   C3'    C4'   O4'      PORG_nu3_multi1
+ C2'   C3'    C4'   O4'      PORG_nu3_multi2
+ C2'   C3'    C4'   O4'      PORG_nu3_multi3
+ C2'   C3'    C4'   O4'      PORG_nu3_multi4
+ C3'   C4'    O4'   C1'      PORG_nu4_multi1
+ C3'   C4'    O4'   C1'      PORG_nu4_multi2
+ C3'   C4'    O4'   C1'      PORG_nu4_multi3
+ C3'   C4'    O4'   C1'      PORG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ RG3 ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT            0.00860    11
+   H1'    H2            0.20060    12
+    N9    N*            0.05130    13
+    C8    CK            0.17930    14
+    H8    H5            0.12660    15
+    N7    NB           -0.51050    16
+    C5    CB            0.14570    17
+    C6    C             0.41900    18
+    O6    O            -0.44430    19
+    N1    NA           -0.93740    20
+    H1    H             0.51160    21
+    C2    CA            0.91450    22
+    N2    N2           -0.85630    23
+   H21    H             0.34240    24
+   H22    H             0.34240    25
+    N3    NC           -0.46820    26
+    C4    CB            0.09070    27
+   C3'    CT            0.20220    28
+   H3'    H1            0.06150    29
+   C2'    CT            0.06700    30
+  H2'1    H1            0.09720    31
+   O2'    OH           -0.61390    32
+  HO'2    HO            0.41860    33
+   O3'    OH           -0.65410    34
+   H3T    HO            0.43760    35
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORG_alpha_multi1
+-O3'    P     O5'   C5'      PORG_alpha_multi2
+-O3'    P     O5'   C5'      PORG_alpha_multi3
+-O3'    P     O5'   C5'      PORG_alpha_multi4
+  P    O5'    C5'   C4'      PORG_beta_multi1
+  P    O5'    C5'   C4'      PORG_beta_multi2
+  P    O5'    C5'   C4'      PORG_beta_multi3
+  P    O5'    C5'   C4'      PORG_beta_multi4
+ O5'   C5'    C4'   C3'      PORG_gamma_multi1
+ O5'   C5'    C4'   C3'      PORG_gamma_multi2
+ O5'   C5'    C4'   C3'      PORG_gamma_multi3
+ O5'   C5'    C4'   C3'      PORG_gamma_multi4
+ C5'   C4'    C3'   O3'      PORG_delta_multi1
+ C5'   C4'    C3'   O3'      PORG_delta_multi2
+ C5'   C4'    C3'   O3'      PORG_delta_multi3
+ C5'   C4'    C3'   O3'      PORG_delta_multi4
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORG_kappa_multi4
+ O4'   C1'    N9    C4       PORG_chi_multi1
+ O4'   C1'    N9    C4       PORG_chi_multi2
+ O4'   C1'    N9    C4       PORG_chi_multi3
+ O4'   C1'    N9    C4       PORG_chi_multi4
+ C4'   O4'    C1'   C2'      PORG_nu0_multi1
+ C4'   O4'    C1'   C2'      PORG_nu0_multi2
+ C4'   O4'    C1'   C2'      PORG_nu0_multi3
+ C4'   O4'    C1'   C2'      PORG_nu0_multi4
+ O4'   C1'    C2'   C3'      PORG_nu1_multi1
+ O4'   C1'    C2'   C3'      PORG_nu1_multi2
+ O4'   C1'    C2'   C3'      PORG_nu1_multi3
+ O4'   C1'    C2'   C3'      PORG_nu1_multi4
+ C1'   C2'    C3'   C4'      PORG_nu2_multi1
+ C1'   C2'    C3'   C4'      PORG_nu2_multi2
+ C1'   C2'    C3'   C4'      PORG_nu2_multi3
+ C1'   C2'    C3'   C4'      PORG_nu2_multi4
+ C2'   C3'    C4'   O4'      PORG_nu3_multi1
+ C2'   C3'    C4'   O4'      PORG_nu3_multi2
+ C2'   C3'    C4'   O4'      PORG_nu3_multi3
+ C2'   C3'    C4'   O4'      PORG_nu3_multi4
+ C3'   C4'    O4'   C1'      PORG_nu4_multi1
+ C3'   C4'    O4'   C1'      PORG_nu4_multi2
+ C3'   C4'    O4'   C1'      PORG_nu4_multi3
+ C3'   C4'    O4'   C1'      PORG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ RC5 ]
+ [ atoms ]
+   H5T    HO            0.42950     1
+   O5'    OH           -0.62230     2
+   C5'    CI            0.05580     3
+  H5'1    H1            0.06790     4
+  H5'2    H1            0.06790     5
+   C4'    CT            0.10650     6
+   H4'    H1            0.11740     7
+   O4'    OS           -0.35480     8
+   C1'    CT           -0.01490     9
+   H1'    H2            0.20290    10
+    N1    N*           -0.02520    11
+    C6    CM            0.00540    12
+    H6    H4            0.20130    13
+    C5    CM           -0.55760    14
+    H5    HA            0.07460    15
+    C4    CA            1.09680    16
+    N4    N2           -0.84100    17
+   H41    H             0.35180    18
+   H42    H             0.35180    19
+    N3    NC           -0.83730    20
+    C2    C             0.67230    21
+    O2    O            -0.56490    22
+   C3'    CT            0.20220    23
+   H3'    H1            0.06150    24
+   C2'    CT            0.06700    25
+  H2'1    H1            0.09720    26
+   O2'    OH           -0.61390    27
+  HO'2    HO            0.41860    28
+   O3'    OS_case      -0.52460    29 
+[ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PORC_gamma_multi1
+ O5'   C5'    C4'   C3'      PORC_gamma_multi2
+ O5'   C5'    C4'   C3'      PORC_gamma_multi3
+ O5'   C5'    C4'   C3'      PORC_gamma_multi4
+ C5'   C4'    C3'   O3'      PORC_delta_multi1
+ C5'   C4'    C3'   O3'      PORC_delta_multi2
+ C5'   C4'    C3'   O3'      PORC_delta_multi3
+ C5'   C4'    C3'   O3'      PORC_delta_multi4
+ C4'   C3'    O3'   +P       PORC_epsilon_multi1
+ C4'   C3'    O3'   +P       PORC_epsilon_multi2
+ C4'   C3'    O3'   +P       PORC_epsilon_multi3
+ C4'   C3'    O3'   +P       PORC_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORC_zeta_multi1
+ C3'   O3'    +P   +O5'      PORC_zeta_multi2
+ C3'   O3'    +P   +O5'      PORC_zeta_multi3
+ C3'   O3'    +P   +O5'      PORC_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi4
+ O4'   C1'    N1    C2       PORC_chi_multi1
+ O4'   C1'    N1    C2       PORC_chi_multi2
+ O4'   C1'    N1    C2       PORC_chi_multi3
+ O4'   C1'    N1    C2       PORC_chi_multi4
+ C4'   O4'    C1'   C2'      PORC_nu0_multi1
+ C4'   O4'    C1'   C2'      PORC_nu0_multi2
+ C4'   O4'    C1'   C2'      PORC_nu0_multi3
+ C4'   O4'    C1'   C2'      PORC_nu0_multi4
+ O4'   C1'    C2'   C3'      PORC_nu1_multi1
+ O4'   C1'    C2'   C3'      PORC_nu1_multi2
+ O4'   C1'    C2'   C3'      PORC_nu1_multi3
+ O4'   C1'    C2'   C3'      PORC_nu1_multi4
+ C1'   C2'    C3'   C4'      PORC_nu2_multi1
+ C1'   C2'    C3'   C4'      PORC_nu2_multi2
+ C1'   C2'    C3'   C4'      PORC_nu2_multi3
+ C1'   C2'    C3'   C4'      PORC_nu2_multi4
+ C2'   C3'    C4'   O4'      PORC_nu3_multi1
+ C2'   C3'    C4'   O4'      PORC_nu3_multi2
+ C2'   C3'    C4'   O4'      PORC_nu3_multi3
+ C2'   C3'    C4'   O4'      PORC_nu3_multi4
+ C3'   C4'    O4'   C1'      PORC_nu4_multi1
+ C3'   C4'    O4'   C1'      PORC_nu4_multi2
+ C3'   C4'    O4'   C1'      PORC_nu4_multi3
+ C3'   C4'    O4'   C1'      PORC_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    N1    N3    C2    O2
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3
+
+[ RC ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT           -0.01490    11
+   H1'    H2            0.20290    12
+    N1    N*           -0.02520    13
+    C6    CM            0.00540    14
+    H6    H4            0.20130    15
+    C5    CM           -0.55760    16
+    H5    HA            0.07460    17
+    C4    CA            1.09680    18
+    N4    N2           -0.84100    19
+   H41    H             0.35180    20
+   H42    H             0.35180    21
+    N3    NC           -0.83730    22
+    C2    C             0.67230    23
+    O2    O            -0.56490    24
+   C3'    CT            0.20220    25
+   H3'    H1            0.06150    26
+   C2'    CT            0.06700    27
+  H2'1    H1            0.09720    28
+   O2'    OH           -0.61390    29
+  HO'2    HO            0.41860    30
+   O3'    OS_case      -0.52460    31
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORC_alpha_multi1
+-O3'    P     O5'   C5'      PORC_alpha_multi2
+-O3'    P     O5'   C5'      PORC_alpha_multi3
+-O3'    P     O5'   C5'      PORC_alpha_multi4
+  P    O5'    C5'   C4'      PORC_beta_multi1
+  P    O5'    C5'   C4'      PORC_beta_multi2
+  P    O5'    C5'   C4'      PORC_beta_multi3
+  P    O5'    C5'   C4'      PORC_beta_multi4
+ O5'   C5'    C4'   C3'      PORC_gamma_multi1
+ O5'   C5'    C4'   C3'      PORC_gamma_multi2
+ O5'   C5'    C4'   C3'      PORC_gamma_multi3
+ O5'   C5'    C4'   C3'      PORC_gamma_multi4
+ C5'   C4'    C3'   O3'      PORC_delta_multi1
+ C5'   C4'    C3'   O3'      PORC_delta_multi2
+ C5'   C4'    C3'   O3'      PORC_delta_multi3
+ C5'   C4'    C3'   O3'      PORC_delta_multi4
+ C4'   C3'    O3'   +P       PORC_epsilon_multi1
+ C4'   C3'    O3'   +P       PORC_epsilon_multi2
+ C4'   C3'    O3'   +P       PORC_epsilon_multi3
+ C4'   C3'    O3'   +P       PORC_epsilon_multi4
+ C3'   O3'    +P   +O5'      PORC_zeta_multi1
+ C3'   O3'    +P   +O5'      PORC_zeta_multi2
+ C3'   O3'    +P   +O5'      PORC_zeta_multi3
+ C3'   O3'    +P   +O5'      PORC_zeta_multi4
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi4
+ O4'   C1'    N1    C2       PORC_chi_multi1
+ O4'   C1'    N1    C2       PORC_chi_multi2
+ O4'   C1'    N1    C2       PORC_chi_multi3
+ O4'   C1'    N1    C2       PORC_chi_multi4
+ C4'   O4'    C1'   C2'      PORC_nu0_multi1
+ C4'   O4'    C1'   C2'      PORC_nu0_multi2
+ C4'   O4'    C1'   C2'      PORC_nu0_multi3
+ C4'   O4'    C1'   C2'      PORC_nu0_multi4
+ O4'   C1'    C2'   C3'      PORC_nu1_multi1
+ O4'   C1'    C2'   C3'      PORC_nu1_multi2
+ O4'   C1'    C2'   C3'      PORC_nu1_multi3
+ O4'   C1'    C2'   C3'      PORC_nu1_multi4
+ C1'   C2'    C3'   C4'      PORC_nu2_multi1
+ C1'   C2'    C3'   C4'      PORC_nu2_multi2
+ C1'   C2'    C3'   C4'      PORC_nu2_multi3
+ C1'   C2'    C3'   C4'      PORC_nu2_multi4
+ C2'   C3'    C4'   O4'      PORC_nu3_multi1
+ C2'   C3'    C4'   O4'      PORC_nu3_multi2
+ C2'   C3'    C4'   O4'      PORC_nu3_multi3
+ C2'   C3'    C4'   O4'      PORC_nu3_multi4
+ C3'   C4'    O4'   C1'      PORC_nu4_multi1
+ C3'   C4'    O4'   C1'      PORC_nu4_multi2
+ C3'   C4'    O4'   C1'      PORC_nu4_multi3
+ C3'   C4'    O4'   C1'      PORC_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    N1    N3    C2    O2
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3
+                        
+[ RC3 ]
+ [ atoms ]
+     P    P             1.16620     1
+   O1P    O2_case      -0.77600     2
+   O2P    O2_case      -0.77600     3
+   O5'    OS_case      -0.49890     4
+   C5'    CI            0.05580     5
+  H5'1    H1            0.06790     6
+  H5'2    H1            0.06790     7
+   C4'    CT            0.10650     8
+   H4'    H1            0.11740     9
+   O4'    OS           -0.35480    10
+   C1'    CT           -0.01490    11
+   H1'    H2            0.20290    12
+    N1    N*           -0.02520    13
+    C6    CM            0.00540    14
+    H6    H4            0.20130    15
+    C5    CM           -0.55760    16
+    H5    HA            0.07460    17
+    C4    CA            1.09680    18
+    N4    N2           -0.84100    19
+   H41    H             0.35180    20
+   H42    H             0.35180    21
+    N3    NC           -0.83730    22
+    C2    C             0.67230    23
+    O2    O            -0.56490    24
+   C3'    CT            0.20220    25
+   H3'    H1            0.06150    26
+   C2'    CT            0.06700    27
+  H2'1    H1            0.09720    28
+   O2'    OH           -0.61390    29
+  HO'2    HO            0.41860    30
+   O3'    OH           -0.65410    31
+   H3T    HO            0.43760    32
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'   O2'
+   O2'  HO'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PORC_alpha_multi1
+-O3'    P     O5'   C5'      PORC_alpha_multi2
+-O3'    P     O5'   C5'      PORC_alpha_multi3
+-O3'    P     O5'   C5'      PORC_alpha_multi4
+  P    O5'    C5'   C4'      PORC_beta_multi1
+  P    O5'    C5'   C4'      PORC_beta_multi2
+  P    O5'    C5'   C4'      PORC_beta_multi3
+  P    O5'    C5'   C4'      PORC_beta_multi4
+ O5'   C5'    C4'   C3'      PORC_gamma_multi1
+ O5'   C5'    C4'   C3'      PORC_gamma_multi2
+ O5'   C5'    C4'   C3'      PORC_gamma_multi3
+ O5'   C5'    C4'   C3'      PORC_gamma_multi4
+ C5'   C4'    C3'   O3'      PORC_delta_multi1
+ C5'   C4'    C3'   O3'      PORC_delta_multi2
+ C5'   C4'    C3'   O3'      PORC_delta_multi3
+ C5'   C4'    C3'   O3'      PORC_delta_multi4
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi1
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi2
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi3
+ HO'2  O2'    C2'   H2'1     PORC_kappa_multi4
+ O4'   C1'    N1    C2       PORC_chi_multi1
+ O4'   C1'    N1    C2       PORC_chi_multi2
+ O4'   C1'    N1    C2       PORC_chi_multi3
+ O4'   C1'    N1    C2       PORC_chi_multi4
+ C4'   O4'    C1'   C2'      PORC_nu0_multi1
+ C4'   O4'    C1'   C2'      PORC_nu0_multi2
+ C4'   O4'    C1'   C2'      PORC_nu0_multi3
+ C4'   O4'    C1'   C2'      PORC_nu0_multi4
+ O4'   C1'    C2'   C3'      PORC_nu1_multi1
+ O4'   C1'    C2'   C3'      PORC_nu1_multi2
+ O4'   C1'    C2'   C3'      PORC_nu1_multi3
+ O4'   C1'    C2'   C3'      PORC_nu1_multi4
+ C1'   C2'    C3'   C4'      PORC_nu2_multi1
+ C1'   C2'    C3'   C4'      PORC_nu2_multi2
+ C1'   C2'    C3'   C4'      PORC_nu2_multi3
+ C1'   C2'    C3'   C4'      PORC_nu2_multi4
+ C2'   C3'    C4'   O4'      PORC_nu3_multi1
+ C2'   C3'    C4'   O4'      PORC_nu3_multi2
+ C2'   C3'    C4'   O4'      PORC_nu3_multi3
+ C2'   C3'    C4'   O4'      PORC_nu3_multi4
+ C3'   C4'    O4'   C1'      PORC_nu4_multi1
+ C3'   C4'    O4'   C1'      PORC_nu4_multi2
+ C3'   C4'    O4'   C1'      PORC_nu4_multi3
+ C3'   C4'    O4'   C1'      PORC_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    N1    N3    C2    O2
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3

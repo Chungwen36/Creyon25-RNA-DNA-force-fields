@@ -1,0 +1,1450 @@
+[ bondedtypes ]
+; Col 1: Type of bond
+; Col 2: Type of angles
+; Col 3: Type of proper dihedrals
+; Col 4: Type of improper dihedrals
+; Col 5: Generate all dihedrals if 1, only heavy atoms of 0.
+; Col 6: Number of excluded neighbors for nonbonded interactions
+; Col 7: Generate 1,4 interactions between pairs of hydrogens if 1
+; Col 8: Remove impropers over the same bond as a proper if it is 1
+; bonds  angles  dihedrals  impropers all_dihedrals nrexcl HH14 RemoveDih
+     1       1          9          4        1         3      1     0
+
+                 
+; 5' (XXF), 3' (XXT), non-terminal (XX)
+
+[ DA5 ]
+ [ atoms ]
+   H5T    HO            0.44220     1
+   O5'    OH           -0.63180     2
+   C5'    CI           -0.00690     3
+  H5'1    H1            0.07540     4
+  H5'2    H1            0.07540     5
+   C4'    CT            0.16290     6
+   H4'    H1            0.11760     7
+   O4'    OS           -0.36910     8
+   C1'    CT            0.07500     9
+   H1'    H2            0.18380    10
+    N9    N*           -0.02460    11
+    C8    CK            0.35310    12
+    H8    H5            0.02720    13
+    N7    NB           -0.66660    14
+    C5    CB            0.04660    15
+    C6    CA            0.75940    16
+    N6    N2           -0.83200    17
+   H61    H             0.35930    18
+   H62    H             0.35930    19
+    N1    NC           -0.73840    20
+    C2    CQ            0.50170    21
+    H2    H5            0.01960    22
+    N3    NC           -0.61430    23
+    C4    CB            0.31250    24
+   C3'    CT            0.07130    25
+   H3'    H1            0.09850    26
+   C2'    CT           -0.08540    27
+  H2'1    HC            0.07180    28
+  H2'2    HC            0.07180    29
+   O3'    OS_case      -0.52320    30
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PODA_gamma_multi1
+ O5'   C5'    C4'   C3'      PODA_gamma_multi2
+ O5'   C5'    C4'   C3'      PODA_gamma_multi3
+ O5'   C5'    C4'   C3'      PODA_gamma_multi4
+ C5'   C4'    C3'   O3'      PODA_delta_multi1
+ C5'   C4'    C3'   O3'      PODA_delta_multi2
+ C5'   C4'    C3'   O3'      PODA_delta_multi3
+ C5'   C4'    C3'   O3'      PODA_delta_multi4
+ C4'   C3'    O3'   +P       PODA_epsilon_multi1
+ C4'   C3'    O3'   +P       PODA_epsilon_multi2
+ C4'   C3'    O3'   +P       PODA_epsilon_multi3
+ C4'   C3'    O3'   +P       PODA_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODA_zeta_multi1
+ C3'   O3'    +P   +O5'      PODA_zeta_multi2
+ C3'   O3'    +P   +O5'      PODA_zeta_multi3
+ C3'   O3'    +P   +O5'      PODA_zeta_multi4
+ O4'   C1'    N9    C4       PODA_chi_multi1
+ O4'   C1'    N9    C4       PODA_chi_multi2
+ O4'   C1'    N9    C4       PODA_chi_multi3
+ O4'   C1'    N9    C4       PODA_chi_multi4
+ C4'   O4'    C1'   C2'      PODA_nu0_multi1
+ C4'   O4'    C1'   C2'      PODA_nu0_multi2
+ C4'   O4'    C1'   C2'      PODA_nu0_multi3
+ C4'   O4'    C1'   C2'      PODA_nu0_multi4
+ O4'   C1'    C2'   C3'      PODA_nu1_multi1
+ O4'   C1'    C2'   C3'      PODA_nu1_multi2
+ O4'   C1'    C2'   C3'      PODA_nu1_multi3
+ O4'   C1'    C2'   C3'      PODA_nu1_multi4
+ C1'   C2'    C3'   C4'      PODA_nu2_multi1
+ C1'   C2'    C3'   C4'      PODA_nu2_multi2
+ C1'   C2'    C3'   C4'      PODA_nu2_multi3
+ C1'   C2'    C3'   C4'      PODA_nu2_multi4
+ C2'   C3'    C4'   O4'      PODA_nu3_multi1
+ C2'   C3'    C4'   O4'      PODA_nu3_multi2
+ C2'   C3'    C4'   O4'      PODA_nu3_multi3
+ C2'   C3'    C4'   O4'      PODA_nu3_multi4
+ C3'   C4'    O4'   C1'      PODA_nu4_multi1
+ C3'   C4'    O4'   C1'      PODA_nu4_multi2
+ C3'   C4'    O4'   C1'      PODA_nu4_multi3
+ C3'   C4'    O4'   C1'      PODA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1
+
+[ DA ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.07500    11
+   H1'    H2            0.18380    12
+    N9    N*           -0.02460    13
+    C8    CK            0.35310    14
+    H8    H5            0.02720    15
+    N7    NB           -0.66660    16
+    C5    CB            0.04660    17
+    C6    CA            0.75940    18
+    N6    N2           -0.83200    19
+   H61    H             0.35930    20
+   H62    H             0.35930    21
+    N1    NC           -0.73840    22
+    C2    CQ            0.50170    23
+    H2    H5            0.01960    24
+    N3    NC           -0.61430    25
+    C4    CB            0.31250    26
+   C3'    CT            0.07130    27
+   H3'    H1            0.09850    28
+   C2'    CT           -0.08540    29
+  H2'1    HC            0.07180    30
+  H2'2    HC            0.07180    31
+   O3'    OS_case      -0.52320    32
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODA_alpha_multi1
+-O3'    P     O5'   C5'      PODA_alpha_multi2
+-O3'    P     O5'   C5'      PODA_alpha_multi3
+-O3'    P     O5'   C5'      PODA_alpha_multi4
+  P    O5'    C5'   C4'      PODA_beta_multi1
+  P    O5'    C5'   C4'      PODA_beta_multi2
+  P    O5'    C5'   C4'      PODA_beta_multi3
+  P    O5'    C5'   C4'      PODA_beta_multi4
+ O5'   C5'    C4'   C3'      PODA_gamma_multi1
+ O5'   C5'    C4'   C3'      PODA_gamma_multi2
+ O5'   C5'    C4'   C3'      PODA_gamma_multi3
+ O5'   C5'    C4'   C3'      PODA_gamma_multi4
+ C5'   C4'    C3'   O3'      PODA_delta_multi1
+ C5'   C4'    C3'   O3'      PODA_delta_multi2
+ C5'   C4'    C3'   O3'      PODA_delta_multi3
+ C5'   C4'    C3'   O3'      PODA_delta_multi4
+ C4'   C3'    O3'   +P       PODA_epsilon_multi1
+ C4'   C3'    O3'   +P       PODA_epsilon_multi2
+ C4'   C3'    O3'   +P       PODA_epsilon_multi3
+ C4'   C3'    O3'   +P       PODA_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODA_zeta_multi1
+ C3'   O3'    +P   +O5'      PODA_zeta_multi2
+ C3'   O3'    +P   +O5'      PODA_zeta_multi3
+ C3'   O3'    +P   +O5'      PODA_zeta_multi4
+ O4'   C1'    N9    C4       PODA_chi_multi1
+ O4'   C1'    N9    C4       PODA_chi_multi2
+ O4'   C1'    N9    C4       PODA_chi_multi3
+ O4'   C1'    N9    C4       PODA_chi_multi4
+ C4'   O4'    C1'   C2'      PODA_nu0_multi1
+ C4'   O4'    C1'   C2'      PODA_nu0_multi2
+ C4'   O4'    C1'   C2'      PODA_nu0_multi3
+ C4'   O4'    C1'   C2'      PODA_nu0_multi4
+ O4'   C1'    C2'   C3'      PODA_nu1_multi1
+ O4'   C1'    C2'   C3'      PODA_nu1_multi2
+ O4'   C1'    C2'   C3'      PODA_nu1_multi3
+ O4'   C1'    C2'   C3'      PODA_nu1_multi4
+ C1'   C2'    C3'   C4'      PODA_nu2_multi1
+ C1'   C2'    C3'   C4'      PODA_nu2_multi2
+ C1'   C2'    C3'   C4'      PODA_nu2_multi3
+ C1'   C2'    C3'   C4'      PODA_nu2_multi4
+ C2'   C3'    C4'   O4'      PODA_nu3_multi1
+ C2'   C3'    C4'   O4'      PODA_nu3_multi2
+ C2'   C3'    C4'   O4'      PODA_nu3_multi3
+ C2'   C3'    C4'   O4'      PODA_nu3_multi4
+ C3'   C4'    O4'   C1'      PODA_nu4_multi1
+ C3'   C4'    O4'   C1'      PODA_nu4_multi2
+ C3'   C4'    O4'   C1'      PODA_nu4_multi3
+ C3'   C4'    O4'   C1'      PODA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'  
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1  
+                        
+[ DA3 ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.07500    11
+   H1'    H2            0.18380    12
+    N9    N*           -0.02460    13
+    C8    CK            0.35310    14
+    H8    H5            0.02720    15
+    N7    NB           -0.66660    16
+    C5    CB            0.04660    17
+    C6    CA            0.75940    18
+    N6    N2           -0.83200    19
+   H61    H             0.35930    20
+   H62    H             0.35930    21
+    N1    NC           -0.73840    22
+    C2    CQ            0.50170    23
+    H2    H5            0.01960    24
+    N3    NC           -0.61430    25
+    C4    CB            0.31250    26
+   C3'    CT            0.07130    27
+   H3'    H1            0.09850    28
+   C2'    CT           -0.08540    29
+  H2'1    HC            0.07180    30
+  H2'2    HC            0.07180    31
+   O3'    OH           -0.65490    32
+   H3T    HO            0.43960    33
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    N6
+    C6    N1
+    N6   H61
+    N6   H62
+    N1    C2
+    C2    H2
+    C2    N3
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODA_alpha_multi1
+-O3'    P     O5'   C5'      PODA_alpha_multi2
+-O3'    P     O5'   C5'      PODA_alpha_multi3
+-O3'    P     O5'   C5'      PODA_alpha_multi4
+  P    O5'    C5'   C4'      PODA_beta_multi1
+  P    O5'    C5'   C4'      PODA_beta_multi2
+  P    O5'    C5'   C4'      PODA_beta_multi3
+  P    O5'    C5'   C4'      PODA_beta_multi4
+ O5'   C5'    C4'   C3'      PODA_gamma_multi1
+ O5'   C5'    C4'   C3'      PODA_gamma_multi2
+ O5'   C5'    C4'   C3'      PODA_gamma_multi3
+ O5'   C5'    C4'   C3'      PODA_gamma_multi4
+ C5'   C4'    C3'   O3'      PODA_delta_multi1
+ C5'   C4'    C3'   O3'      PODA_delta_multi2
+ C5'   C4'    C3'   O3'      PODA_delta_multi3
+ C5'   C4'    C3'   O3'      PODA_delta_multi4
+ O4'   C1'    N9    C4       PODA_chi_multi1
+ O4'   C1'    N9    C4       PODA_chi_multi2
+ O4'   C1'    N9    C4       PODA_chi_multi3
+ O4'   C1'    N9    C4       PODA_chi_multi4
+ C4'   O4'    C1'   C2'      PODA_nu0_multi1
+ C4'   O4'    C1'   C2'      PODA_nu0_multi2
+ C4'   O4'    C1'   C2'      PODA_nu0_multi3
+ C4'   O4'    C1'   C2'      PODA_nu0_multi4
+ O4'   C1'    C2'   C3'      PODA_nu1_multi1
+ O4'   C1'    C2'   C3'      PODA_nu1_multi2
+ O4'   C1'    C2'   C3'      PODA_nu1_multi3
+ O4'   C1'    C2'   C3'      PODA_nu1_multi4
+ C1'   C2'    C3'   C4'      PODA_nu2_multi1
+ C1'   C2'    C3'   C4'      PODA_nu2_multi2
+ C1'   C2'    C3'   C4'      PODA_nu2_multi3
+ C1'   C2'    C3'   C4'      PODA_nu2_multi4
+ C2'   C3'    C4'   O4'      PODA_nu3_multi1
+ C2'   C3'    C4'   O4'      PODA_nu3_multi2
+ C2'   C3'    C4'   O4'      PODA_nu3_multi3
+ C2'   C3'    C4'   O4'      PODA_nu3_multi4
+ C3'   C4'    O4'   C1'      PODA_nu4_multi1
+ C3'   C4'    O4'   C1'      PODA_nu4_multi2
+ C3'   C4'    O4'   C1'      PODA_nu4_multi3
+ C3'   C4'    O4'   C1'      PODA_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'  
+    C6   H61    N6   H62
+    N9    N7    C8    H8
+    N1    N3    C2    H2
+    C5    N6    C6    N1  
+
+                 
+[ DT5 ]
+ [ atoms ]
+   H5T    HO            0.44220     1
+   O5'    OH           -0.63180     2
+   C5'    CI           -0.00690     3
+  H5'1    H1            0.07540     4
+  H5'2    H1            0.07540     5
+   C4'    CT            0.16290     6
+   H4'    H1            0.11760     7
+   O4'    OS           -0.36910     8
+   C1'    CT            0.09800     9
+   H1'    H2            0.18040    10
+    N1    N*            0.05320    11
+    C6    CM           -0.12820    12
+    H6    H4            0.18380    13
+    C5    CM           -0.22460    14
+    C7    CT           -0.22000    15
+   H71    HC            0.06790    16
+   H72    HC            0.06790    17
+   H73    HC            0.06790    18
+    C4    C             0.61990    19
+    O4    O            -0.51470    20
+    N3    NA           -0.61390    21
+    H3    H             0.41820    22
+    C2    C             0.60510    23
+    O2    O            -0.53930    24
+   C3'    CT            0.07130    25
+   H3'    H1            0.09850    26
+   C2'    CT           -0.08540    27
+  H2'1    HC            0.07180    28
+  H2'2    HC            0.07180    29
+   O3'    OS_case      -0.52320    30
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    C7
+    C5    C4
+    C7   H71
+    C7   H72
+    C7   H73
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PODT_gamma_multi1
+ O5'   C5'    C4'   C3'      PODT_gamma_multi2
+ O5'   C5'    C4'   C3'      PODT_gamma_multi3
+ O5'   C5'    C4'   C3'      PODT_gamma_multi4
+ C5'   C4'    C3'   O3'      PODT_delta_multi1
+ C5'   C4'    C3'   O3'      PODT_delta_multi2
+ C5'   C4'    C3'   O3'      PODT_delta_multi3
+ C5'   C4'    C3'   O3'      PODT_delta_multi4
+ C4'   C3'    O3'   +P       PODT_epsilon_multi1
+ C4'   C3'    O3'   +P       PODT_epsilon_multi2
+ C4'   C3'    O3'   +P       PODT_epsilon_multi3
+ C4'   C3'    O3'   +P       PODT_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODT_zeta_multi1
+ C3'   O3'    +P   +O5'      PODT_zeta_multi2
+ C3'   O3'    +P   +O5'      PODT_zeta_multi3
+ C3'   O3'    +P   +O5'      PODT_zeta_multi4
+ O4'   C1'    N1    C2       PODT_chi_multi1
+ O4'   C1'    N1    C2       PODT_chi_multi2
+ O4'   C1'    N1    C2       PODT_chi_multi3
+ O4'   C1'    N1    C2       PODT_chi_multi4
+ C4'   O4'    C1'   C2'      PODT_nu0_multi1
+ C4'   O4'    C1'   C2'      PODT_nu0_multi2
+ C4'   O4'    C1'   C2'      PODT_nu0_multi3
+ C4'   O4'    C1'   C2'      PODT_nu0_multi4
+ O4'   C1'    C2'   C3'      PODT_nu1_multi1
+ O4'   C1'    C2'   C3'      PODT_nu1_multi2
+ O4'   C1'    C2'   C3'      PODT_nu1_multi3
+ O4'   C1'    C2'   C3'      PODT_nu1_multi4
+ C1'   C2'    C3'   C4'      PODT_nu2_multi1
+ C1'   C2'    C3'   C4'      PODT_nu2_multi2
+ C1'   C2'    C3'   C4'      PODT_nu2_multi3
+ C1'   C2'    C3'   C4'      PODT_nu2_multi4
+ C2'   C3'    C4'   O4'      PODT_nu3_multi1
+ C2'   C3'    C4'   O4'      PODT_nu3_multi2
+ C2'   C3'    C4'   O4'      PODT_nu3_multi3
+ C2'   C3'    C4'   O4'      PODT_nu3_multi4
+ C3'   C4'    O4'   C1'      PODT_nu4_multi1
+ C3'   C4'    O4'   C1'      PODT_nu4_multi2
+ C3'   C4'    O4'   C1'      PODT_nu4_multi3
+ C3'   C4'    O4'   C1'      PODT_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C4    C6    C5    C7
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+                        
+[ DT ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.09800    11
+   H1'    H2            0.18040    12
+    N1    N*            0.05320    13
+    C6    CM           -0.12820    14
+    H6    H4            0.18380    15
+    C5    CM           -0.22460    16
+    C7    CT           -0.22000    17
+   H71    HC            0.06790    18
+   H72    HC            0.06790    19
+   H73    HC            0.06790    20
+    C4    C             0.61990    21
+    O4    O            -0.51470    22
+    N3    NA           -0.61390    23
+    H3    H             0.41820    24
+    C2    C             0.60510    25
+    O2    O            -0.53930    26
+   C3'    CT            0.07130    27
+   H3'    H1            0.09850    28
+   C2'    CT           -0.08540    29
+  H2'1    HC            0.07180    30
+  H2'2    HC            0.07180    31
+   O3'    OS_case      -0.52320    32
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    C7
+    C5    C4
+    C7   H71
+    C7   H72
+    C7   H73
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODT_alpha_multi1
+-O3'    P     O5'   C5'      PODT_alpha_multi2
+-O3'    P     O5'   C5'      PODT_alpha_multi3
+-O3'    P     O5'   C5'      PODT_alpha_multi4
+  P    O5'    C5'   C4'      PODT_beta_multi1
+  P    O5'    C5'   C4'      PODT_beta_multi2
+  P    O5'    C5'   C4'      PODT_beta_multi3
+  P    O5'    C5'   C4'      PODT_beta_multi4
+ O5'   C5'    C4'   C3'      PODT_gamma_multi1
+ O5'   C5'    C4'   C3'      PODT_gamma_multi2
+ O5'   C5'    C4'   C3'      PODT_gamma_multi3
+ O5'   C5'    C4'   C3'      PODT_gamma_multi4
+ C5'   C4'    C3'   O3'      PODT_delta_multi1
+ C5'   C4'    C3'   O3'      PODT_delta_multi2
+ C5'   C4'    C3'   O3'      PODT_delta_multi3
+ C5'   C4'    C3'   O3'      PODT_delta_multi4
+ C4'   C3'    O3'   +P       PODT_epsilon_multi1
+ C4'   C3'    O3'   +P       PODT_epsilon_multi2
+ C4'   C3'    O3'   +P       PODT_epsilon_multi3
+ C4'   C3'    O3'   +P       PODT_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODT_zeta_multi1
+ C3'   O3'    +P   +O5'      PODT_zeta_multi2
+ C3'   O3'    +P   +O5'      PODT_zeta_multi3
+ C3'   O3'    +P   +O5'      PODT_zeta_multi4
+ O4'   C1'    N1    C2       PODT_chi_multi1
+ O4'   C1'    N1    C2       PODT_chi_multi2
+ O4'   C1'    N1    C2       PODT_chi_multi3
+ O4'   C1'    N1    C2       PODT_chi_multi4
+ C4'   O4'    C1'   C2'      PODT_nu0_multi1
+ C4'   O4'    C1'   C2'      PODT_nu0_multi2
+ C4'   O4'    C1'   C2'      PODT_nu0_multi3
+ C4'   O4'    C1'   C2'      PODT_nu0_multi4
+ O4'   C1'    C2'   C3'      PODT_nu1_multi1
+ O4'   C1'    C2'   C3'      PODT_nu1_multi2
+ O4'   C1'    C2'   C3'      PODT_nu1_multi3
+ O4'   C1'    C2'   C3'      PODT_nu1_multi4
+ C1'   C2'    C3'   C4'      PODT_nu2_multi1
+ C1'   C2'    C3'   C4'      PODT_nu2_multi2
+ C1'   C2'    C3'   C4'      PODT_nu2_multi3
+ C1'   C2'    C3'   C4'      PODT_nu2_multi4
+ C2'   C3'    C4'   O4'      PODT_nu3_multi1
+ C2'   C3'    C4'   O4'      PODT_nu3_multi2
+ C2'   C3'    C4'   O4'      PODT_nu3_multi3
+ C2'   C3'    C4'   O4'      PODT_nu3_multi4
+ C3'   C4'    O4'   C1'      PODT_nu4_multi1
+ C3'   C4'    O4'   C1'      PODT_nu4_multi2
+ C3'   C4'    O4'   C1'      PODT_nu4_multi3
+ C3'   C4'    O4'   C1'      PODT_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C4    C6    C5    C7
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+                        
+[ DT3 ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.09800    11
+   H1'    H2            0.18040    12
+    N1    N*            0.05320    13
+    C6    CM           -0.12820    14
+    H6    H4            0.18380    15
+    C5    CM           -0.22460    16
+    C7    CT           -0.22000    17
+   H71    HC            0.06790    18
+   H72    HC            0.06790    19
+   H73    HC            0.06790    20
+    C4    C             0.61990    21
+    O4    O            -0.51470    22
+    N3    NA           -0.61390    23
+    H3    H             0.41820    24
+    C2    C             0.60510    25
+    O2    O            -0.53930    26
+   C3'    CT            0.07130    27
+   H3'    H1            0.09850    28
+   C2'    CT           -0.08540    29
+  H2'1    HC            0.07180    30
+  H2'2    HC            0.07180    31
+   O3'    OH           -0.65490    32
+   H3T    HO            0.43960    33
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    C7
+    C5    C4
+    C7   H71
+    C7   H72
+    C7   H73
+    C4    O4
+    C4    N3
+    N3    H3
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODT_alpha_multi1
+-O3'    P     O5'   C5'      PODT_alpha_multi2
+-O3'    P     O5'   C5'      PODT_alpha_multi3
+-O3'    P     O5'   C5'      PODT_alpha_multi4
+  P    O5'    C5'   C4'      PODT_beta_multi1
+  P    O5'    C5'   C4'      PODT_beta_multi2
+  P    O5'    C5'   C4'      PODT_beta_multi3
+  P    O5'    C5'   C4'      PODT_beta_multi4
+ O5'   C5'    C4'   C3'      PODT_gamma_multi1
+ O5'   C5'    C4'   C3'      PODT_gamma_multi2
+ O5'   C5'    C4'   C3'      PODT_gamma_multi3
+ O5'   C5'    C4'   C3'      PODT_gamma_multi4
+ C5'   C4'    C3'   O3'      PODT_delta_multi1
+ C5'   C4'    C3'   O3'      PODT_delta_multi2
+ C5'   C4'    C3'   O3'      PODT_delta_multi3
+ C5'   C4'    C3'   O3'      PODT_delta_multi4
+ O4'   C1'    N1    C2       PODT_chi_multi1
+ O4'   C1'    N1    C2       PODT_chi_multi2
+ O4'   C1'    N1    C2       PODT_chi_multi3
+ O4'   C1'    N1    C2       PODT_chi_multi4
+ C4'   O4'    C1'   C2'      PODT_nu0_multi1
+ C4'   O4'    C1'   C2'      PODT_nu0_multi2
+ C4'   O4'    C1'   C2'      PODT_nu0_multi3
+ C4'   O4'    C1'   C2'      PODT_nu0_multi4
+ O4'   C1'    C2'   C3'      PODT_nu1_multi1
+ O4'   C1'    C2'   C3'      PODT_nu1_multi2
+ O4'   C1'    C2'   C3'      PODT_nu1_multi3
+ O4'   C1'    C2'   C3'      PODT_nu1_multi4
+ C1'   C2'    C3'   C4'      PODT_nu2_multi1
+ C1'   C2'    C3'   C4'      PODT_nu2_multi2
+ C1'   C2'    C3'   C4'      PODT_nu2_multi3
+ C1'   C2'    C3'   C4'      PODT_nu2_multi4
+ C2'   C3'    C4'   O4'      PODT_nu3_multi1
+ C2'   C3'    C4'   O4'      PODT_nu3_multi2
+ C2'   C3'    C4'   O4'      PODT_nu3_multi3
+ C2'   C3'    C4'   O4'      PODT_nu3_multi4
+ C3'   C4'    O4'   C1'      PODT_nu4_multi1
+ C3'   C4'    O4'   C1'      PODT_nu4_multi2
+ C3'   C4'    O4'   C1'      PODT_nu4_multi3
+ C3'   C4'    O4'   C1'      PODT_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    C4    C6    C5    C7
+    N1    N3    C2    O2
+    C5    N3    C4    O4
+    C4    C2    N3    H3  
+    N1    C5    C6    H6
+                        
+
+[ DG5 ]
+ [ atoms ]
+   H5T    HO            0.44220     1
+   O5'    OH           -0.63180     2
+   C5'    CI           -0.00690     3
+  H5'1    H1            0.07540     4
+  H5'2    H1            0.07540     5
+   C4'    CT            0.16290     6
+   H4'    H1            0.11760     7
+   O4'    OS           -0.36910     8
+   C1'    CT            0.04020     9
+   H1'    H2            0.17460    10
+    N9    N*            0.05130    11
+    C8    CK            0.17930    12
+    H8    H5            0.12660    13
+    N7    NB           -0.51050    14
+    C5    CB            0.14570    15
+    C6    C             0.41900    16
+    O6    O            -0.44430    17
+    N1    NA           -0.93740    18
+    H1    H             0.51160    19
+    C2    CA            0.91450    20
+    N2    N2           -0.85630    21
+   H21    H             0.34240    22
+   H22    H             0.34240    23
+    N3    NC           -0.46820    24
+    C4    CB            0.09070    25
+   C3'    CT            0.07130    26
+   H3'    H1            0.09850    27
+   C2'    CT           -0.08540    28
+  H2'1    HC            0.07180    29
+  H2'2    HC            0.07180    30
+   O3'    OS_case      -0.52320    31
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PODG_gamma_multi1
+ O5'   C5'    C4'   C3'      PODG_gamma_multi2
+ O5'   C5'    C4'   C3'      PODG_gamma_multi3
+ O5'   C5'    C4'   C3'      PODG_gamma_multi4
+ C5'   C4'    C3'   O3'      PODG_delta_multi1
+ C5'   C4'    C3'   O3'      PODG_delta_multi2
+ C5'   C4'    C3'   O3'      PODG_delta_multi3
+ C5'   C4'    C3'   O3'      PODG_delta_multi4
+ C4'   C3'    O3'   +P       PODG_epsilon_multi1
+ C4'   C3'    O3'   +P       PODG_epsilon_multi2
+ C4'   C3'    O3'   +P       PODG_epsilon_multi3
+ C4'   C3'    O3'   +P       PODG_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODG_zeta_multi1
+ C3'   O3'    +P   +O5'      PODG_zeta_multi2
+ C3'   O3'    +P   +O5'      PODG_zeta_multi3
+ C3'   O3'    +P   +O5'      PODG_zeta_multi4
+ O4'   C1'    N9    C4       PODG_chi_multi1
+ O4'   C1'    N9    C4       PODG_chi_multi2
+ O4'   C1'    N9    C4       PODG_chi_multi3
+ O4'   C1'    N9    C4       PODG_chi_multi4
+ C4'   O4'    C1'   C2'      PODG_nu0_multi1
+ C4'   O4'    C1'   C2'      PODG_nu0_multi2
+ C4'   O4'    C1'   C2'      PODG_nu0_multi3
+ C4'   O4'    C1'   C2'      PODG_nu0_multi4
+ O4'   C1'    C2'   C3'      PODG_nu1_multi1
+ O4'   C1'    C2'   C3'      PODG_nu1_multi2
+ O4'   C1'    C2'   C3'      PODG_nu1_multi3
+ O4'   C1'    C2'   C3'      PODG_nu1_multi4
+ C1'   C2'    C3'   C4'      PODG_nu2_multi1
+ C1'   C2'    C3'   C4'      PODG_nu2_multi2
+ C1'   C2'    C3'   C4'      PODG_nu2_multi3
+ C1'   C2'    C3'   C4'      PODG_nu2_multi4
+ C2'   C3'    C4'   O4'      PODG_nu3_multi1
+ C2'   C3'    C4'   O4'      PODG_nu3_multi2
+ C2'   C3'    C4'   O4'      PODG_nu3_multi3
+ C2'   C3'    C4'   O4'      PODG_nu3_multi4
+ C3'   C4'    O4'   C1'      PODG_nu4_multi1
+ C3'   C4'    O4'   C1'      PODG_nu4_multi2
+ C3'   C4'    O4'   C1'      PODG_nu4_multi3
+ C3'   C4'    O4'   C1'      PODG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ DG ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.04020    11
+   H1'    H2            0.17460    12
+    N9    N*            0.05130    13
+    C8    CK            0.17930    14
+    H8    H5            0.12660    15
+    N7    NB           -0.51050    16
+    C5    CB            0.14570    17
+    C6    C             0.41900    18
+    O6    O            -0.44430    19
+    N1    NA           -0.93740    20
+    H1    H             0.51160    21
+    C2    CA            0.91450    22
+    N2    N2           -0.85630    23
+   H21    H             0.34240    24
+   H22    H             0.34240    25
+    N3    NC           -0.46820    26
+    C4    CB            0.09070    27
+   C3'    CT            0.07130    28
+   H3'    H1            0.09850    29
+   C2'    CT           -0.08540    30
+  H2'1    HC            0.07180    31
+  H2'2    HC            0.07180    32
+   O3'    OS_case      -0.52320    33
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODG_alpha_multi1
+-O3'    P     O5'   C5'      PODG_alpha_multi2
+-O3'    P     O5'   C5'      PODG_alpha_multi3
+-O3'    P     O5'   C5'      PODG_alpha_multi4
+  P    O5'    C5'   C4'      PODG_beta_multi1
+  P    O5'    C5'   C4'      PODG_beta_multi2
+  P    O5'    C5'   C4'      PODG_beta_multi3
+  P    O5'    C5'   C4'      PODG_beta_multi4
+ O5'   C5'    C4'   C3'      PODG_gamma_multi1
+ O5'   C5'    C4'   C3'      PODG_gamma_multi2
+ O5'   C5'    C4'   C3'      PODG_gamma_multi3
+ O5'   C5'    C4'   C3'      PODG_gamma_multi4
+ C5'   C4'    C3'   O3'      PODG_delta_multi1
+ C5'   C4'    C3'   O3'      PODG_delta_multi2
+ C5'   C4'    C3'   O3'      PODG_delta_multi3
+ C5'   C4'    C3'   O3'      PODG_delta_multi4
+ C4'   C3'    O3'   +P       PODG_epsilon_multi1
+ C4'   C3'    O3'   +P       PODG_epsilon_multi2
+ C4'   C3'    O3'   +P       PODG_epsilon_multi3
+ C4'   C3'    O3'   +P       PODG_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODG_zeta_multi1
+ C3'   O3'    +P   +O5'      PODG_zeta_multi2
+ C3'   O3'    +P   +O5'      PODG_zeta_multi3
+ C3'   O3'    +P   +O5'      PODG_zeta_multi4
+ O4'   C1'    N9    C4       PODG_chi_multi1
+ O4'   C1'    N9    C4       PODG_chi_multi2
+ O4'   C1'    N9    C4       PODG_chi_multi3
+ O4'   C1'    N9    C4       PODG_chi_multi4
+ C4'   O4'    C1'   C2'      PODG_nu0_multi1
+ C4'   O4'    C1'   C2'      PODG_nu0_multi2
+ C4'   O4'    C1'   C2'      PODG_nu0_multi3
+ C4'   O4'    C1'   C2'      PODG_nu0_multi4
+ O4'   C1'    C2'   C3'      PODG_nu1_multi1
+ O4'   C1'    C2'   C3'      PODG_nu1_multi2
+ O4'   C1'    C2'   C3'      PODG_nu1_multi3
+ O4'   C1'    C2'   C3'      PODG_nu1_multi4
+ C1'   C2'    C3'   C4'      PODG_nu2_multi1
+ C1'   C2'    C3'   C4'      PODG_nu2_multi2
+ C1'   C2'    C3'   C4'      PODG_nu2_multi3
+ C1'   C2'    C3'   C4'      PODG_nu2_multi4
+ C2'   C3'    C4'   O4'      PODG_nu3_multi1
+ C2'   C3'    C4'   O4'      PODG_nu3_multi2
+ C2'   C3'    C4'   O4'      PODG_nu3_multi3
+ C2'   C3'    C4'   O4'      PODG_nu3_multi4
+ C3'   C4'    O4'   C1'      PODG_nu4_multi1
+ C3'   C4'    O4'   C1'      PODG_nu4_multi2
+ C3'   C4'    O4'   C1'      PODG_nu4_multi3
+ C3'   C4'    O4'   C1'      PODG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ DG3 ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT            0.04020    11
+   H1'    H2            0.17460    12
+    N9    N*            0.05130    13
+    C8    CK            0.17930    14
+    H8    H5            0.12660    15
+    N7    NB           -0.51050    16
+    C5    CB            0.14570    17
+    C6    C             0.41900    18
+    O6    O            -0.44430    19
+    N1    NA           -0.93740    20
+    H1    H             0.51160    21
+    C2    CA            0.91450    22
+    N2    N2           -0.85630    23
+   H21    H             0.34240    24
+   H22    H             0.34240    25
+    N3    NC           -0.46820    26
+    C4    CB            0.09070    27
+   C3'    CT            0.07130    28
+   H3'    H1            0.09850    29
+   C2'    CT           -0.08540    30
+  H2'1    HC            0.07180    31
+  H2'2    HC            0.07180    32
+   O3'    OH           -0.65490    33
+   H3T    HO            0.43960    34
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N9
+   C1'   C2'
+    N9    C8
+    N9    C4
+    C8    H8
+    C8    N7
+    N7    C5
+    C5    C6
+    C5    C4
+    C6    O6
+    C6    N1
+    N1    H1
+    N1    C2
+    C2    N2
+    C2    N3
+    N2   H21
+    N2   H22
+    N3    C4
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODG_alpha_multi1
+-O3'    P     O5'   C5'      PODG_alpha_multi2
+-O3'    P     O5'   C5'      PODG_alpha_multi3
+-O3'    P     O5'   C5'      PODG_alpha_multi4
+  P    O5'    C5'   C4'      PODG_beta_multi1
+  P    O5'    C5'   C4'      PODG_beta_multi2
+  P    O5'    C5'   C4'      PODG_beta_multi3
+  P    O5'    C5'   C4'      PODG_beta_multi4
+ O5'   C5'    C4'   C3'      PODG_gamma_multi1
+ O5'   C5'    C4'   C3'      PODG_gamma_multi2
+ O5'   C5'    C4'   C3'      PODG_gamma_multi3
+ O5'   C5'    C4'   C3'      PODG_gamma_multi4
+ C5'   C4'    C3'   O3'      PODG_delta_multi1
+ C5'   C4'    C3'   O3'      PODG_delta_multi2
+ C5'   C4'    C3'   O3'      PODG_delta_multi3
+ C5'   C4'    C3'   O3'      PODG_delta_multi4
+ O4'   C1'    N9    C4       PODG_chi_multi1
+ O4'   C1'    N9    C4       PODG_chi_multi2
+ O4'   C1'    N9    C4       PODG_chi_multi3
+ O4'   C1'    N9    C4       PODG_chi_multi4
+ C4'   O4'    C1'   C2'      PODG_nu0_multi1
+ C4'   O4'    C1'   C2'      PODG_nu0_multi2
+ C4'   O4'    C1'   C2'      PODG_nu0_multi3
+ C4'   O4'    C1'   C2'      PODG_nu0_multi4
+ O4'   C1'    C2'   C3'      PODG_nu1_multi1
+ O4'   C1'    C2'   C3'      PODG_nu1_multi2
+ O4'   C1'    C2'   C3'      PODG_nu1_multi3
+ O4'   C1'    C2'   C3'      PODG_nu1_multi4
+ C1'   C2'    C3'   C4'      PODG_nu2_multi1
+ C1'   C2'    C3'   C4'      PODG_nu2_multi2
+ C1'   C2'    C3'   C4'      PODG_nu2_multi3
+ C1'   C2'    C3'   C4'      PODG_nu2_multi4
+ C2'   C3'    C4'   O4'      PODG_nu3_multi1
+ C2'   C3'    C4'   O4'      PODG_nu3_multi2
+ C2'   C3'    C4'   O4'      PODG_nu3_multi3
+ C2'   C3'    C4'   O4'      PODG_nu3_multi4
+ C3'   C4'    O4'   C1'      PODG_nu4_multi1
+ C3'   C4'    O4'   C1'      PODG_nu4_multi2
+ C3'   C4'    O4'   C1'      PODG_nu4_multi3
+ C3'   C4'    O4'   C1'      PODG_nu4_multi4
+ [ impropers ]
+    C4    C8    N9   C1'
+    C5    N1    C6    O6
+    C6    C2    N1    H1
+    C2   H21    N2   H22
+    N9    N7    C8    H8
+    N2    N1    C2    N3
+                        
+[ DC5 ]
+ [ atoms ]
+   H5T    HO            0.44220     1
+   O5'    OH           -0.63180     2
+   C5'    CI           -0.00690     3
+  H5'1    H1            0.07540     4
+  H5'2    H1            0.07540     5
+   C4'    CT            0.16290     6
+   H4'    H1            0.11760     7
+   O4'    OS           -0.36910     8
+   C1'    CT           -0.00270     9
+   H1'    H2            0.19630    10
+    N1    N*           -0.02520    11
+    C6    CM            0.00540    12
+    H6    H4            0.20130    13
+    C5    CM           -0.55760    14
+    H5    HA            0.07460    15
+    C4    CA            1.09680    16
+    N4    N2           -0.84100    17
+   H41    H             0.35180    18
+   H42    H             0.35180    19
+    N3    NC           -0.83730    20
+    C2    C             0.67230    21
+    O2    O            -0.56490    22
+   C3'    CT            0.07130    23
+   H3'    H1            0.09850    24
+   C2'    CT           -0.08540    25
+  H2'1    HC            0.07180    26
+  H2'2    HC            0.07180    27
+   O3'    OS_case      -0.52320    28
+ [ bonds ]
+   H5T   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+ [ dihedrals ]
+ O5'   C5'    C4'   C3'      PODC_gamma_multi1
+ O5'   C5'    C4'   C3'      PODC_gamma_multi2
+ O5'   C5'    C4'   C3'      PODC_gamma_multi3
+ O5'   C5'    C4'   C3'      PODC_gamma_multi4
+ C5'   C4'    C3'   O3'      PODC_delta_multi1
+ C5'   C4'    C3'   O3'      PODC_delta_multi2
+ C5'   C4'    C3'   O3'      PODC_delta_multi3
+ C5'   C4'    C3'   O3'      PODC_delta_multi4
+ C4'   C3'    O3'   +P       PODC_epsilon_multi1
+ C4'   C3'    O3'   +P       PODC_epsilon_multi2
+ C4'   C3'    O3'   +P       PODC_epsilon_multi3
+ C4'   C3'    O3'   +P       PODC_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODC_zeta_multi1
+ C3'   O3'    +P   +O5'      PODC_zeta_multi2
+ C3'   O3'    +P   +O5'      PODC_zeta_multi3
+ C3'   O3'    +P   +O5'      PODC_zeta_multi4
+ O4'   C1'    N1    C2       PODC_chi_multi1
+ O4'   C1'    N1    C2       PODC_chi_multi2
+ O4'   C1'    N1    C2       PODC_chi_multi3
+ O4'   C1'    N1    C2       PODC_chi_multi4
+ C4'   O4'    C1'   C2'      PODC_nu0_multi1
+ C4'   O4'    C1'   C2'      PODC_nu0_multi2
+ C4'   O4'    C1'   C2'      PODC_nu0_multi3
+ C4'   O4'    C1'   C2'      PODC_nu0_multi4
+ O4'   C1'    C2'   C3'      PODC_nu1_multi1
+ O4'   C1'    C2'   C3'      PODC_nu1_multi2
+ O4'   C1'    C2'   C3'      PODC_nu1_multi3
+ O4'   C1'    C2'   C3'      PODC_nu1_multi4
+ C1'   C2'    C3'   C4'      PODC_nu2_multi1
+ C1'   C2'    C3'   C4'      PODC_nu2_multi2
+ C1'   C2'    C3'   C4'      PODC_nu2_multi3
+ C1'   C2'    C3'   C4'      PODC_nu2_multi4
+ C2'   C3'    C4'   O4'      PODC_nu3_multi1
+ C2'   C3'    C4'   O4'      PODC_nu3_multi2
+ C2'   C3'    C4'   O4'      PODC_nu3_multi3
+ C2'   C3'    C4'   O4'      PODC_nu3_multi4
+ C3'   C4'    O4'   C1'      PODC_nu4_multi1
+ C3'   C4'    O4'   C1'      PODC_nu4_multi2
+ C3'   C4'    O4'   C1'      PODC_nu4_multi3
+ C3'   C4'    O4'   C1'      PODC_nu4_multi4
+ [ impropers ]
+   C1'    N1    C6    C2
+    N1    N3    C2    O2 
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3
+                        
+[ DC ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT           -0.00270    11
+   H1'    H2            0.19630    12
+    N1    N*           -0.02520    13
+    C6    CM            0.00540    14
+    H6    H4            0.20130    15
+    C5    CM           -0.55760    16
+    H5    HA            0.07460    17
+    C4    CA            1.09680    18
+    N4    N2           -0.84100    19
+   H41    H             0.35180    20
+   H42    H             0.35180    21
+    N3    NC           -0.83730    22
+    C2    C             0.67230    23
+    O2    O            -0.56490    24
+   C3'    CT            0.07130    25
+   H3'    H1            0.09850    26
+   C2'    CT           -0.08540    27
+  H2'1    HC            0.07180    28
+  H2'2    HC            0.07180    29
+   O3'    OS_case      -0.52320    30
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODC_alpha_multi1
+-O3'    P     O5'   C5'      PODC_alpha_multi2
+-O3'    P     O5'   C5'      PODC_alpha_multi3
+-O3'    P     O5'   C5'      PODC_alpha_multi4
+  P    O5'    C5'   C4'      PODC_beta_multi1
+  P    O5'    C5'   C4'      PODC_beta_multi2
+  P    O5'    C5'   C4'      PODC_beta_multi3
+  P    O5'    C5'   C4'      PODC_beta_multi4
+ O5'   C5'    C4'   C3'      PODC_gamma_multi1
+ O5'   C5'    C4'   C3'      PODC_gamma_multi2
+ O5'   C5'    C4'   C3'      PODC_gamma_multi3
+ O5'   C5'    C4'   C3'      PODC_gamma_multi4
+ C5'   C4'    C3'   O3'      PODC_delta_multi1
+ C5'   C4'    C3'   O3'      PODC_delta_multi2
+ C5'   C4'    C3'   O3'      PODC_delta_multi3
+ C5'   C4'    C3'   O3'      PODC_delta_multi4
+ C4'   C3'    O3'   +P       PODC_epsilon_multi1
+ C4'   C3'    O3'   +P       PODC_epsilon_multi2
+ C4'   C3'    O3'   +P       PODC_epsilon_multi3
+ C4'   C3'    O3'   +P       PODC_epsilon_multi4
+ C3'   O3'    +P   +O5'      PODC_zeta_multi1
+ C3'   O3'    +P   +O5'      PODC_zeta_multi2
+ C3'   O3'    +P   +O5'      PODC_zeta_multi3
+ C3'   O3'    +P   +O5'      PODC_zeta_multi4
+ O4'   C1'    N1    C2       PODC_chi_multi1
+ O4'   C1'    N1    C2       PODC_chi_multi2
+ O4'   C1'    N1    C2       PODC_chi_multi3
+ O4'   C1'    N1    C2       PODC_chi_multi4
+ C4'   O4'    C1'   C2'      PODC_nu0_multi1
+ C4'   O4'    C1'   C2'      PODC_nu0_multi2
+ C4'   O4'    C1'   C2'      PODC_nu0_multi3
+ C4'   O4'    C1'   C2'      PODC_nu0_multi4
+ O4'   C1'    C2'   C3'      PODC_nu1_multi1
+ O4'   C1'    C2'   C3'      PODC_nu1_multi2
+ O4'   C1'    C2'   C3'      PODC_nu1_multi3
+ O4'   C1'    C2'   C3'      PODC_nu1_multi4
+ C1'   C2'    C3'   C4'      PODC_nu2_multi1
+ C1'   C2'    C3'   C4'      PODC_nu2_multi2
+ C1'   C2'    C3'   C4'      PODC_nu2_multi3
+ C1'   C2'    C3'   C4'      PODC_nu2_multi4
+ C2'   C3'    C4'   O4'      PODC_nu3_multi1
+ C2'   C3'    C4'   O4'      PODC_nu3_multi2
+ C2'   C3'    C4'   O4'      PODC_nu3_multi3
+ C2'   C3'    C4'   O4'      PODC_nu3_multi4
+ C3'   C4'    O4'   C1'      PODC_nu4_multi1
+ C3'   C4'    O4'   C1'      PODC_nu4_multi2
+ C3'   C4'    O4'   C1'      PODC_nu4_multi3
+ C3'   C4'    O4'   C1'      PODC_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    N1    N3    C2    O2 
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3
+                        
+[ DC3 ]
+ [ atoms ]
+     P    P             1.16590     1
+   O1P    O2_case      -0.77610     2
+   O2P    O2_case      -0.77610     3
+   O5'    OS_case      -0.49540     4
+   C5'    CI           -0.00690     5
+  H5'1    H1            0.07540     6
+  H5'2    H1            0.07540     7
+   C4'    CT            0.16290     8
+   H4'    H1            0.11760     9
+   O4'    OS           -0.36910    10
+   C1'    CT           -0.00270    11
+   H1'    H2            0.19630    12
+    N1    N*           -0.02520    13
+    C6    CM            0.00540    14
+    H6    H4            0.20130    15
+    C5    CM           -0.55760    16
+    H5    HA            0.07460    17
+    C4    CA            1.09680    18
+    N4    N2           -0.84100    19
+   H41    H             0.35180    20
+   H42    H             0.35180    21
+    N3    NC           -0.83730    22
+    C2    C             0.67230    23
+    O2    O            -0.56490    24
+   C3'    CT            0.07130    25
+   H3'    H1            0.09850    26
+   C2'    CT           -0.08540    27
+  H2'1    HC            0.07180    28
+  H2'2    HC            0.07180    29
+   O3'    OH           -0.65490    30
+   H3T    HO            0.43960    31
+ [ bonds ]
+     P   O1P
+     P   O2P
+     P   O5'
+   O5'   C5'
+   C5'  H5'1
+   C5'  H5'2
+   C5'   C4'
+   C4'   H4'
+   C4'   O4'
+   C4'   C3'
+   O4'   C1'
+   C1'   H1'
+   C1'    N1
+   C1'   C2'
+    N1    C6
+    N1    C2
+    C6    H6
+    C6    C5
+    C5    H5
+    C5    C4
+    C4    N4
+    C4    N3
+    N4   H41
+    N4   H42
+    N3    C2
+    C2    O2
+   C3'   H3'
+   C3'   C2'
+   C3'   O3'
+   C2'  H2'1
+   C2'  H2'2
+   O3'   H3T
+  -O3'     P
+ [ dihedrals ]
+-O3'    P     O5'   C5'      PODC_alpha_multi1
+-O3'    P     O5'   C5'      PODC_alpha_multi2
+-O3'    P     O5'   C5'      PODC_alpha_multi3
+-O3'    P     O5'   C5'      PODC_alpha_multi4
+  P    O5'    C5'   C4'      PODC_beta_multi1
+  P    O5'    C5'   C4'      PODC_beta_multi2
+  P    O5'    C5'   C4'      PODC_beta_multi3
+  P    O5'    C5'   C4'      PODC_beta_multi4
+ O5'   C5'    C4'   C3'      PODC_gamma_multi1
+ O5'   C5'    C4'   C3'      PODC_gamma_multi2
+ O5'   C5'    C4'   C3'      PODC_gamma_multi3
+ O5'   C5'    C4'   C3'      PODC_gamma_multi4
+ C5'   C4'    C3'   O3'      PODC_delta_multi1
+ C5'   C4'    C3'   O3'      PODC_delta_multi2
+ C5'   C4'    C3'   O3'      PODC_delta_multi3
+ C5'   C4'    C3'   O3'      PODC_delta_multi4
+ O4'   C1'    N1    C2       PODC_chi_multi1
+ O4'   C1'    N1    C2       PODC_chi_multi2
+ O4'   C1'    N1    C2       PODC_chi_multi3
+ O4'   C1'    N1    C2       PODC_chi_multi4
+ C4'   O4'    C1'   C2'      PODC_nu0_multi1
+ C4'   O4'    C1'   C2'      PODC_nu0_multi2
+ C4'   O4'    C1'   C2'      PODC_nu0_multi3
+ C4'   O4'    C1'   C2'      PODC_nu0_multi4
+ O4'   C1'    C2'   C3'      PODC_nu1_multi1
+ O4'   C1'    C2'   C3'      PODC_nu1_multi2
+ O4'   C1'    C2'   C3'      PODC_nu1_multi3
+ O4'   C1'    C2'   C3'      PODC_nu1_multi4
+ C1'   C2'    C3'   C4'      PODC_nu2_multi1
+ C1'   C2'    C3'   C4'      PODC_nu2_multi2
+ C1'   C2'    C3'   C4'      PODC_nu2_multi3
+ C1'   C2'    C3'   C4'      PODC_nu2_multi4
+ C2'   C3'    C4'   O4'      PODC_nu3_multi1
+ C2'   C3'    C4'   O4'      PODC_nu3_multi2
+ C2'   C3'    C4'   O4'      PODC_nu3_multi3
+ C2'   C3'    C4'   O4'      PODC_nu3_multi4
+ C3'   C4'    O4'   C1'      PODC_nu4_multi1
+ C3'   C4'    O4'   C1'      PODC_nu4_multi2
+ C3'   C4'    O4'   C1'      PODC_nu4_multi3
+ C3'   C4'    O4'   C1'      PODC_nu4_multi4
+ [ impropers ]
+    C2    C6    N1   C1'
+    N1    N3    C2    O2
+    C4   H41    N4   H42
+    N1    C5    C6    H6
+    C6    C4    C5    H5
+    C5    N4    C4    N3
+
